@@ -1,0 +1,31 @@
+service_id,customer_id,car_id,service_date,service_description,total_cost
+1,1,1,2025-07-01,"Oil change and filter replacement",1200.00
+2,2,2,2025-07-03,"Brake pad replacement",1500.00
+3,3,3,2025-07-05,"Battery replacement",6000.00
+4,4,4,2025-07-07,"Full service",8500.00
+5,5,5,2025-07-09,"Air filter and spark plug change",1000.00
+6,6,6,2025-07-11,"Radiator repair",7800.00
+7,7,7,2025-07-13,"Clutch plate replacement",4500.00
+8,8,8,2025-07-15,"Fuel pump replacement",7000.00
+9,9,9,2025-07-17,"Timing belt replacement",2000.00
+10,10,10,2025-07-19,"Headlight replacement",3500.00
+11,1,1,2025-07-01,"Oil change and filter replacement",1200.00
+12,2,2,2025-07-03,"Brake pad replacement",1500.00
+13,3,3,2025-07-05,"Battery replacement",6000.00
+14,4,4,2025-07-07,"Full service",8500.00
+15,5,5,2025-07-09,"Air filter and spark plug change",1000.00
+16,6,6,2025-07-11,"Radiator repair",7800.00
+17,7,7,2025-07-13,"Clutch plate replacement",4500.00
+18,8,8,2025-07-15,"Fuel pump replacement",7000.00
+19,9,9,2025-07-17,"Timing belt replacement",2000.00
+20,10,10,2025-07-19,"Headlight replacement",3500.00
+21,11,11,2025-07-21,"Alternator replacement",8700.00
+22,12,12,2025-07-23,"Starter motor fix",7400.00
+23,13,13,2025-07-25,"Shock absorber replacement",4200.00
+24,14,14,2025-07-27,"Windshield replacement",9200.00
+25,15,15,2025-07-29,"Tail light fix",2900.00
+26,16,16,2025-07-31,"Horn and wiper blade replacement",1000.00
+27,17,17,2025-08-02,"AC compressor replacement",9800.00
+28,18,18,2025-08-04,"Engine mount replacement",5000.00
+29,19,19,2025-08-06,"Muffler replacement",5400.00
+30,20,20,2025-08-08,"Full service and diagnostics",11000.00

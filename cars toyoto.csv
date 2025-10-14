@@ -1,0 +1,31 @@
+car_id,model_name,year,engine_type,price
+1,Corolla,2023,Petrol,1500000.00
+2,Camry,2022,Hybrid,2800000.00
+3,Fortuner,2023,Diesel,3500000.00
+4,"Innova Crysta",2021,Diesel,2500000.00
+5,Yaris,2020,Petrol,1200000.00
+6,Hilux,2023,Diesel,3300000.00
+7,Glanza,2022,Petrol,900000.00
+8,"Urban Cruiser",2021,Petrol,1100000.00
+9,Etios,2019,Petrol,800000.00
+10,"Land Cruiser",2023,Diesel,9000000.00
+11,Corolla,2023,Petrol,1500000.00
+12,Camry,2022,Hybrid,2800000.00
+13,Fortuner,2023,Diesel,3500000.00
+14,"Innova Crysta",2021,Diesel,2500000.00
+15,Yaris,2020,Petrol,1200000.00
+16,Hilux,2023,Diesel,3300000.00
+17,Glanza,2022,Petrol,900000.00
+18,"Urban Cruiser",2021,Petrol,1100000.00
+19,Etios,2019,Petrol,800000.00
+20,"Land Cruiser",2023,Diesel,9000000.00
+21,Supra,2022,Petrol,5500000.00
+22,Prius,2021,Hybrid,2400000.00
+23,C-HR,2020,Petrol,2200000.00
+24,RAV4,2023,Hybrid,3200000.00
+25,Sequoia,2022,Diesel,7000000.00
+26,Tundra,2023,Diesel,6500000.00
+27,Avalon,2021,Petrol,3000000.00
+28,Sienna,2022,Hybrid,3500000.00
+29,Mirai,2023,Hydrogen,4500000.00
+30,Vios,2020,Petrol,1000000.00

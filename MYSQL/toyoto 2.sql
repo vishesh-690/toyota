@@ -1,0 +1,3 @@
+USE toyoto;
+SELECT * FROM Services LIMIT 10;
+EXPLAIN SELECT * FROM Services WHERE Cost > 500;
